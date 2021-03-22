@@ -1,1 +1,30 @@
-Welcome to the CSCI-5828-Project wiki!
+## Project introduction
+In this project, we are going to build a website for merchants to sell products. On this website, users would be able to search, view and purchase products, the merchant would be able to post products, accept orders, and monitor sales. The website would support user management, merchant management, product management and administration.   
+
+In this project, we are going to use React.js to build the frontend and Flask as the backend server. We are going to use gradle as build tool and github actions as CI/CD platform. We plan to use docker container to test and deploy our work. 
+
+Our team would use Github projects to organize our development and we are going to follow an agile workflow. We are to hold weekly sprints and conduct daily scrums to make sure the project is on the right track. 
+
+## Project tools
+We are going to use Kanban to track the project progress and Projects in Github to track user stories. Backend is written in Python and Flask. We are using Next.js which is web framework based on React to write frontend. 
+
+## Project deployment
+We are going to use Heroku to deploy our web application
+
+
+
+## Design decisions we have made
+
+
+## Coordination with team
+We are using Slack to communicate, anything about the project will be posted in the Slack channel. The team is meeting weekly on Zoom. 
+
+## Work distribution
+|Name||Work|
+|:---|
+|Qiuyang Wang||team coordination, documentation, frontend development, backend development|
+|Xinyu Jiang||documentation,frontend development|
+|Ange-Thierry Ishimwe||documentation, frontend development|
+|Ann Marie Mahon||documentation, frontend development|
+|Duanfeng Gao||backend development, application deployment|
+
