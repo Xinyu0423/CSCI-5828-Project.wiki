@@ -22,10 +22,11 @@ We are using Slack to communicate, anything about the project will be posted in 
 ## Work distribution
 
 |Name||Work|
-|:---||:---:|
-|Qiuyang Wang||team coordination, documentation, frontend development, backend development|
-|Xinyu Jiang||documentation,frontend development|
-|Ange-Thierry Ishimwe||documentation, frontend development|
-|Ann Marie Mahon||documentation, frontend development|
-|Duanfeng Gao||backend development, application deployment|
+|:---|:---:|
+|Qiuyang Wang|team coordination/documentation/frontend development/backend development|
+|Xinyu Jiang|documentation/frontend development|
+|Ange-Thierry Ishimwe|documentation/frontend development|
+|Ann Marie Mahon|documentation/frontend development|
+|Duanfeng Gao|backend development/application deployment|
+
 
