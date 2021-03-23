@@ -10,5 +10,6 @@ Use Next.js built-in image component function, create images for the product, th
 ### User Information
 Use SQL tables to store user information and use "Get" and "Put" method in JS to visualize and change user information.\
 **Tool** : JavaScript, Sqlite\
+**Expectation iterations needed**: 2 weeks, 1 week to write code, one week to test the code\
 **User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
-As an admin, I should be able to list all products and users\
+As an admin, I should be able to list all products and users - 5 - Xinyu Jiang
