@@ -7,6 +7,7 @@ Use Next.js built-in image component function, create images for the product, th
 **Expectation iterations needed**: 2-3 weeks; 1-2 week to write code; 1 week to test functionalities\
 **User stories**: As a client, I want to see the images of the products I am viewing - 5 - Qiuyang Wang
 
+## Xinyu Jiang
 ### User Information
 Use SQL tables to store user information and use "Get" and "Put" method in JS to visualize and change user information.\
 **Tool** : JavaScript, Sqlite\
