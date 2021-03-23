@@ -23,7 +23,7 @@ Implement password requirements and hashing for registration and comparison for 
 **User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
 
 ## Duanfeng Gao
-### Authentication and Authorization\
+### Authentication and Authorization
 The auth server would supply methods to both authenticate and authorize the requests for accessing user information and other resources on the API server. \
 **Tool**: Flask, PostgreSQL\
 **Expectation iterations needed**: 2 weeks. 1 week for API design and 1 week for implementation and test\
