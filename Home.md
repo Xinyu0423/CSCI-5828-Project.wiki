@@ -6,7 +6,7 @@ In this project, we are going to use React.js to build the frontend and Flask as
 Our team would use Github projects to organize our development and we are going to follow an agile workflow. We are to hold weekly sprints and conduct daily scrums to make sure the project is on the right track. 
 
 ## Project tools
-We are going to use Kanban to track the project progress and Projects in Github to track user stories. Backend is written in Python and Flask. We are using Next.js which is web framework based on React to write frontend. 
+We are going to use [Github Projects](https://github.com/Xinyu0423/CSCI-5828-Project/projects/5) to track user stories. Backend is written in Python and Flask. We are using Next.js which is web framework based on React to write frontend. 
 
 ## Project deployment
 We are going to use Heroku to deploy our web application
