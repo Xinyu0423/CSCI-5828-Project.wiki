@@ -14,3 +14,10 @@ Use SQL tables to store user and pruduct information and use "Get" and "Put" met
 **Expectation iterations needed**: 2 weeks, 1 week to write code, one week to test the code\
 **User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
 As an admin, I should be able to list all products and users - 5 - Xinyu Jiang
+
+## Ann Marie Mahon
+### Registration and signup
+Implement password requirements and hashing for registration and comparison for login.  Functions to handle registration and login.\
+**Tool** : JavaScript, Sqlite\
+**Expectation iterations needed**: 2 weeks, 1 week to write code, 1 week to test the code\
+**User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
