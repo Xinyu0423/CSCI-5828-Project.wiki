@@ -5,4 +5,10 @@
 Use Next.js built-in image component function, create images for the product, the images will be inserted as slides format. The images will be presented next to the product name.\
 **Tool** : Next.js\
 **Expectation iterations needed**: 2-3 weeks; 1-2 week to write code; 1 week to test functionalities\
-**User stories**: As a client, I want to see the images of the products I am viewing - 5 - Qiuyang Wang 
+**User stories**: As a client, I want to see the images of the products I am viewing - 5 - Qiuyang Wang
+
+### User Information
+Use SQL tables to store user information and use "Get" and "Put" method in JS to visualize and change user information.\
+**Tool** : JavaScript, Sqlite\
+**User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
+As an admin, I should be able to list all products and users\
