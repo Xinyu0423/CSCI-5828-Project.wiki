@@ -14,7 +14,7 @@ We are going to use Heroku to deploy our web application
 
 
 ## Design decisions we have made
-One decision we made is to separate frontend and backend through restful API design. In order for better cooperation of our team members, splitting our project into several durable fractions would be the best practice. In the aspect of build the website, frontend and backend are the two major parts. Naturally we would build an abstraction or interaction layer between frontend and backend to separate them for concurrent design and coding. Consequently we choose to use the restful API design as our interaction between frontend and backend. Moreover, with the handful features of Postman on APIs, we are able to build a test suite for the backend and also a mock API server for the frontend, which is very helpful.
+One decision we made is to separate frontend and backend through restful API design. For better cooperation of our team members, splitting our project into several durable fractions would be the best practice. In the aspect of build the website, frontend and backend are the two major parts. Naturally we would build an abstraction or interaction layer between frontend and backend to separate them for concurrent design and coding. Consequently we choose to use the restful API design as our interaction between frontend and backend. Moreover, with the handful features of Postman on APIs, we are able to build a test suite for the backend and also a mock API server for the frontend, which is very helpful.
 
 ## Coordination with team
 We are using Slack to communicate, anything about the project will be posted in the Slack channel. The team is meeting weekly on Zoom. 
