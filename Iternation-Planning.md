@@ -1,5 +1,7 @@
 ## Week 10 Iternation
 
+User stories can be found here(https://github.com/Xinyu0423/CSCI-5828-Project/projects/5)
+
 ## Qiuyang Wang 
 ### Product images
 Use Next.js built-in image component function, create images for the product, the images will be inserted as slides format. The images will be presented next to the product name.\
