@@ -37,4 +37,6 @@ The auth server would supply methods to both authenticate and authorize the requ
 
 
 ## Burndown Chart
-[![6H6ooq.jpg](https://z3.ax1x.com/2021/03/24/6H6ooq.jpg)](https://imgtu.com/i/6H6ooq)
+<p align="center">
+  <img width="460" height="300" src="https://imgtu.com/i/6H6ooq">
+</p>
