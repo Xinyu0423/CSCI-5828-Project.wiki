@@ -1,4 +1,4 @@
-## Week 10 Iternation
+## Iternation(Week 9-10)
 
 User stories can be found here [User Stories](https://github.com/Xinyu0423/CSCI-5828-Project/projects/5)
 
