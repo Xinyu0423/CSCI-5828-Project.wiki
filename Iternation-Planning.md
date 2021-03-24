@@ -1,6 +1,6 @@
 ## Week 10 Iternation
 
-User stories can be found here(https://github.com/Xinyu0423/CSCI-5828-Project/projects/5)
+User stories can be found here[User Stories](https://github.com/Xinyu0423/CSCI-5828-Project/projects/5)
 
 ## Qiuyang Wang 
 ### Product images
