@@ -28,3 +28,6 @@ The auth server would supply methods to both authenticate and authorize the requ
 **Tool**: Flask, PostgreSQL\
 **Expectation iterations needed**: 2 weeks. 1 week for API design and 1 week for implementation and test\
 **User stories**: As a client, I should be able to get information stored on the website securely.
+
+
+## Burndown Chart
