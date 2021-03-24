@@ -35,6 +35,13 @@ The auth server would supply methods to both authenticate and authorize the requ
 **Start**: Mar 22nd\
 **User stories**: As a client, I should be able to get information stored on the website securely.
 
+## Ange-Thierry Ishimwe
+### Search for products
+Add a search algorithm to find products based on name or category in our database. \
+**Tool**: Flask, PostgreSQL\
+**Expectation iterations needed**: 2 weeks. 1 week for writing code and 1 week of test\
+**Start**: Mar 22nd\
+**User stories**: As a client, I should be able to get search for products using the name of the product or category.
 
 ## Burndown Chart
 <p align="center">
