@@ -90,3 +90,13 @@ Create a webpage to provide information about the website, project and link to o
 **Actual iteration** : 1 hour
 **Start**: Mar 29th\
 **User stories**: As whoever is viewing the website, he/she should be able to see what is the website about, who created the website, etc.-3 - Qiuyang Wang
+
+## Ann Marie Mahon
+
+### Registration and signup
+In Progress, behind schedule\
+Implement password requirements and hashing for registration and comparison for login.  Functions to handle registration and login.\
+**Tool** : JavaScript, Sqlite\
+**Expectation iterations needed**: 1 additional week to catch up, implement tests\
+**Start**: Mar 22nd\
+**User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
