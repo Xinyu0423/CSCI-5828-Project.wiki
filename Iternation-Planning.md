@@ -94,7 +94,7 @@ Create a webpage to provide information about the website, project and link to o
 
 
 ### Unit test
-Since all of my works are web page design, therefore all of testing were done through running npm run dev. And all of the features added to the project have been tested. Currently, I am working on Jest, I am going to use Jest to test the web pages as I develop the project. Jest file can be found in test folder under pages.
+Since all of my works are web page design, therefore all of testing were done through running npm run dev. And all of the features added to the project have been tested. Currently, I am working on Jest, I am going to use Jest to test the web pages as I develop the project. 
 
 ## Ann Marie Mahon
 
