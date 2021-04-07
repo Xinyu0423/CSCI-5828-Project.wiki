@@ -100,3 +100,13 @@ Implement password requirements and hashing for registration and comparison for 
 **Expectation iterations needed**: 1 additional week to catch up, implement tests\
 **Start**: Mar 22nd\
 **User stories** : As a client, I should be able to login in with my ID and password, and change password anytime\
+
+## Ange-Thierry Ishimwe
+
+### Search for products
+In Progress, currently have the search bar working the only thing left is to connect it to the API and run tests\
+Add a search algorithm to find products based on name or category in our database. \
+**Tool**: Flask, PostgreSQL\
+**Expectation iterations needed**:  1 week of testing the code\
+**Start**: Mar 22nd\
+**User stories**: As a client, I should be able to get search for products using the name of the product or category.
