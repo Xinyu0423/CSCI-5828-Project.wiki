@@ -120,7 +120,7 @@ Add a search algorithm to find products based on name or category in our databas
 
 ### User and Product Information Web Pages
 In process, currently working on list products information pages.\
-**Tool**: Falsk, Javascript
+**Tool**: Falsk, Javascript\
 **Expectation iterations needed**: 1 week to write the code\
 **Start**: April 6th\
 **User stories** : \
