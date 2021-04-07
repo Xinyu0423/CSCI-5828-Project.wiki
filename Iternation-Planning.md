@@ -91,6 +91,11 @@ Create a webpage to provide information about the website, project and link to o
 **Start**: Mar 29th\
 **User stories**: As whoever is viewing the website, he/she should be able to see what is the website about, who created the website, etc.-3 - Qiuyang Wang
 
+
+
+### Unit test
+Since all of my works are web page design, therefore all of testing were done through running npm run dev. And all of the features added to the project have been tested. Currently, I am working on Jest, I am going to use Jest to test the web pages as I develop the project. Jest file can be found in test folder under pages.
+
 ## Ann Marie Mahon
 
 ### Registration and signup
