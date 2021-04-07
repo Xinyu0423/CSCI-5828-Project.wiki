@@ -125,7 +125,7 @@ In process, currently working on list products information pages.\
 **Start**: April 6th\
 **User stories** :
 As an admin, I should be able to list all products.\
-As an admin, I should be able to list all users.\
+As an admin, I should be able to list all users.
 
 
 
