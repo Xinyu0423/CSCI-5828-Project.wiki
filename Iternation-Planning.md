@@ -118,9 +118,10 @@ Add a search algorithm to find products based on name or category in our databas
 
 ## Xinyu Jiang
 
-### User and Product Information Web Pages\
-** Tool**: Falsk, Javascript\
-**Expectation iterations needed**: 1 week to write the code
+### User and Product Information Web Pages
+In process, currently working on list products information pages.\
+**Tool**: Falsk, Javascript
+**Expectation iterations needed**: 1 week to write the code\
 **Start**: April 6th\
 **User stories** : \
 As an admin, I should be able to list all products.\
