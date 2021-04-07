@@ -104,8 +104,8 @@ Implement password requirements and hashing for registration and comparison for 
 ## Ange-Thierry Ishimwe
 
 ### Search for products
-In Progress, currently have the search bar working the only thing left is to connect it to the API and run tests\
-Add a search algorithm to find products based on name or category in our database. \
+In Progress, I currently have the search bar working. The only thing left is to connect it to the API and run tests.\
+Add a search algorithm to find products based on name or category in our database.
 **Tool**: Flask, PostgreSQL\
 **Expectation iterations needed**:  1 week of testing the code\
 **Start**: Mar 22nd\
