@@ -115,3 +115,16 @@ Add a search algorithm to find products based on name or category in our databas
 **Expectation iterations needed**:  1 week of testing the code\
 **Start**: Mar 22nd\
 **User stories**: As a client, I should be able to get search for products using the name of the product or category.
+
+## Xinyu Jiang
+
+### User and Product Information Web Pages\
+** Tool**: Falsk, Javascript\
+**Expectation iterations needed**: 1 week to write the code
+**Start**: April 6th\
+**User stories** : \
+As an admin, I should be able to list all products.\
+As an admin, I should be able to list all users.
+
+
+
