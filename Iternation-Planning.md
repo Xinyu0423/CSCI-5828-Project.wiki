@@ -123,9 +123,9 @@ In process, currently working on list products information pages.\
 **Tool**: Falsk, Javascript\
 **Expectation iterations needed**: 1 week to write the code\
 **Start**: April 6th\
-**User stories** : \
+**User stories** :
 As an admin, I should be able to list all products.\
-As an admin, I should be able to list all users.
+As an admin, I should be able to list all users.\
 
 
 
