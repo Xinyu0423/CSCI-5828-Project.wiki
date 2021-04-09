@@ -128,4 +128,7 @@ As an admin, I should be able to list all products.\
 As an admin, I should be able to list all users.
 
 
-
+## Burndown Chart
+<p align="center">
+  <a href="https://imgtu.com/i/cUf8QU"><img src="https://z3.ax1x.com/2021/04/09/cUf8QU.png" alt="cUf8QU.png" border="0" /></a>
+</p>
