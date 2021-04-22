@@ -132,3 +132,25 @@ As an admin, I should be able to list all users.
 <p align="center">
   <a href="https://imgtu.com/i/cUf8QU"><img src="https://z3.ax1x.com/2021/04/09/cUf8QU.png" alt="cUf8QU.png" border="0" /></a>
 </p>
+
+
+## Iteration (Week 14-15)
+
+## Qiuyang Wang
+
+### Frontend design&Development 
+Design and develop main page, product page, product info page, order page, trending page.  
+**Tool**: next.js\
+**Expectation iterations needed**: 4 days to develop and design, 2 days to test\
+**Start**: April 13rd\
+**User stories** :
+As an admin, I should be able to list all products.\
+As an admin, I should be able to see single product info.\
+
+### Create trending API calls
+Use Github trending repo api, retrieve current trending repo in github and insert it into the web app. And rank the repos by stars 
+**Tool**: next.js, github-trending-repo\
+**Expectation iterations needed**: 2 days to write the code, 1 day to test\
+**Start**: April 15th\
+**User stories** :
+As a user, I should be able to see some trending info.\
