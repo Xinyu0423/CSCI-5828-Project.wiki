@@ -28,4 +28,4 @@ We are using Slack to communicate, anything about the project will be posted in 
 |Xinyu Jiang |_documentation/essay reviews/Weekly essays/frontend development_|essay 4/frontend development|Essay Review/Frontend Development|Weekly essay/Frontend development/Essay Review|
 |Ange-Thierry Ishimwe |_documentation/ frontend development_|essay 4, essay 4 reviews|main page development/ search bar|search bar development|
 |Ann Marie Mahon |_documentation/ frontend development_|essay 4 markdown convert|
-|Duanfeng Gao|_backend development/ application deployment/ frontend development_|backend development, project build|
+|Duanfeng Gao|_backend development/ application deployment/ frontend development_|backend development, project build|Continous integration, unit tests, production, moniroting web app|Continous integration, unit tests, production, moniroting web app|
