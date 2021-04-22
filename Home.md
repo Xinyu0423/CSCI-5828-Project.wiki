@@ -25,7 +25,7 @@ We are using Slack to communicate, anything about the project will be posted in 
 |Name|Works|Week 10 Iteration|Week 11-13 Iteration|
 |:---|:---|:---:|:---:|
 |Qiuyang Wang|_documentation/ frontend development/ backend development_|product image function development|main page development/product info page/about project page/product info page development|
-|Xinyu Jiang |_documentation/ frontend development_|essay reviews|Weekly essays
+|Xinyu Jiang |_documentation/essay reviews/Weekly essays frontend development_|
 |Ange-Thierry Ishimwe |_documentation/ frontend development_|essay 4, essay 4 reviews|main page development/ search bar 
 |Ann Marie Mahon |_documentation/ frontend development_|essay 4 markdown convert|
 |Duanfeng Gao|_backend development/ application deployment/ frontend development_|backend development, project build|
