@@ -164,3 +164,13 @@ Design and develop main page with a search bar.
 **Start**: April 13rd\
 **User stories** :
 As a client, I should be able to search for products using the name of the product or ID number.
+
+## Xinyu Jiang
+
+### Frontend development
+Development the product searching function.
+**Tool**: next.js\
+**Expectation iterations needed**: 1 week to write the code, 2 days to test\
+**Start**: April 16th\
+**User stories** :
+As a user, I should be able to see the list of products.\
