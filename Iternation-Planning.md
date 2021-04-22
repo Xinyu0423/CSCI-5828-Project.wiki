@@ -154,3 +154,13 @@ Use Github trending repo api, retrieve current trending repo in github and inser
 **Start**: April 15th\
 **User stories** :
 As a user, I should be able to see some trending info.\
+
+## Ange-Thierry Ishimwe
+
+### Frontend design&Development 
+Design and develop main page with a search bar.  
+**Tool**: next.js\
+**Expectation iterations needed**: 5 days to develop and design, 1 days to test\
+**Start**: April 13rd\
+**User stories** :
+As a client, I should be able to search for products using the name of the product or ID number.
