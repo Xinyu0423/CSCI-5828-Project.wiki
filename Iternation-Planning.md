@@ -173,4 +173,4 @@ Development the product searching function.\
 **Expectation iterations needed**: 1 week to write the code, 2 days to test\
 **Start**: April 16th\
 **User stories** :
-As a user, I should be able to list all the products.
+As a user, I should be able to see the list all the products.
