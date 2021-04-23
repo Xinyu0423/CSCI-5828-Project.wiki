@@ -174,3 +174,7 @@ Development the product searching function.\
 **Start**: April 16th\
 **User stories** :
 As a user, I should be able to see the list all the products.
+
+## Burndown Chart
+
+[![burndownchart-last.png](https://i.postimg.cc/hv0bf65J/burndownchart-last.png)](https://postimg.cc/XBpyPH33)
