@@ -10,7 +10,7 @@ Since we are developing our app in another repo, you probably noticed that there
 You can find our web application here: [QXAAD](https://csci5828app.herokuapp.com/)
 
 ## Project tools
-We are going to use [Github Projects](https://github.com/Xinyu0423/CSCI-5828-Project/projects/5) to track user stories. Backend is written in Python and Flask. We are using Next.js which is web framework based on React to write frontend. 
+We are going to use [Github Projects](https://github.com/Xinyu0423/CSCI-5828-Project/projects/5) to track user stories. Backend is written in Python and Flask. We are using Next.js which is web framework based on React to write frontend. We are going to use Postman to write and test our apis.\
 
 ## Project deployment
 We are going to use Heroku to deploy our web application
