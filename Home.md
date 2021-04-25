@@ -5,6 +5,9 @@ In this project, we are going to use React.js to build the frontend and Flask as
 
 Our team would use Github projects to organize our development and we are going to follow an agile workflow. We are to hold weekly sprints and conduct daily scrums to make sure the project is on the right track. 
 
+## Deployment
+You can find our web application here: [QXAAD](https://csci5828app.herokuapp.com/)
+
 ## Project tools
 We are going to use [Github Projects](https://github.com/Xinyu0423/CSCI-5828-Project/projects/5) to track user stories. Backend is written in Python and Flask. We are using Next.js which is web framework based on React to write frontend. 
 
@@ -46,7 +49,7 @@ For retrieving multiple objects, we first retrieve the objects and create path, 
 
 For data analyzer, we first tried to use amazon api which can return the trending/top selling products currently on Amazon, but using this api call is not free and the price is overwhelming for us. So we turned to Goole trending search which is a api call returns the trending searches in last 24 hours, but there were just too many information, one single search result could be 10-20 characters, which is not appropriate to present it in our website. Therefore we gave up to use these two APIs, in the end, we chose to use github trending api which returns the most trending github repo on github currently. To use the API, we also created a async function to retrieve the Promise object the API returns, then use await function to get the JSON object from the returned Promise object. \
 [![trends.png](https://i.postimg.cc/d3HsP03V/trends.png)](https://postimg.cc/Cn8TbSb3)
-####
+
 
 ## Work distribution
 
