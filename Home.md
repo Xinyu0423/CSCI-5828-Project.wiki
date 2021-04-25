@@ -6,6 +6,7 @@ In this project, we are going to use React.js to build the frontend and Flask as
 Our team would use Github projects to organize our development and we are going to follow an agile workflow. We are to hold weekly sprints and conduct daily scrums to make sure the project is on the right track. 
 
 ## Deployment
+Since we are developing our app in another repo, you probably noticed that there are not much activities going on this repo except documentation part, the other repo can be found [here](https://github.com/kevgao/csci5828)\
 You can find our web application here: [QXAAD](https://csci5828app.herokuapp.com/)
 
 ## Project tools
