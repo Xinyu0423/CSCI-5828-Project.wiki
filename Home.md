@@ -19,6 +19,35 @@ One decision we made is to separate frontend and backend through restful API des
 ## Coordination with team
 We are using Slack to communicate, anything about the project will be posted in the Slack channel. The team is meeting weekly on Zoom. 
 
+## Final Project Status
+Most of the backend works have been finished in week 15, and major part of the frontend features have been finished. The only part that are not finished is user login/register feature. 
+
+## Design Details
+Since we are building up a web application, therefore the design can be split into two parts, frontend and backend.
+### Backend
+For backend which is in app folder, contains the api calls and database tables schemes.
+We used Postman to develop APIs for our website, also Postman provides API testing and documentation. \
+[![postman-api.png](https://i.postimg.cc/SKMpTrcR/postman-api.png)](https://postimg.cc/GBdN9v7n)
+
+For database design, we used sqlalchemy to build up our database schemes.\
+[![database-sqlalchemy.png](https://i.postimg.cc/Gtq08Sn7/database-sqlalchemy.png)](https://postimg.cc/bSDV4gJk)
+
+After APIs and database schemes have been created, we deployed our API on heroku to test our API and  check database status in real time, the link can be found here: [API](http://csci5828api.herokuapp.com/api/)
+
+### Frontend
+We used Next.js to create and design our frontend, Next.js is react framework which is really useful to build web application. \
+All of our web pages contains header which we created in component folder, headers contains redirect links for users to go to different web pages when they are viewing our website. And search bar is also built in the header.\
+For retrieving and presenting data in our web pages, we used the async function in next.js to retrieve data from our database. \
+
+[![retrieve-data.png](https://i.postimg.cc/wjFVK8cb/retrieve-data.png)](https://postimg.cc/xXJHHZZK)
+For retrieving multiple objects, we first retrieve the objects and create path, then present required item in the corresponding web page, this process used the two functions: getStaticPaths() and GetStaticProps().\
+
+[![retrieve-multiple-data.png](https://i.postimg.cc/MGFmT7L7/retrieve-multiple-data.png)](https://postimg.cc/XZ9C1C4q)
+
+For data analyzer, we first tried to use amazon api which can return the trending/top selling products currently on Amazon, but using this api call is not free and the price is overwhelming for us. So we turned to Goole trending search which is a api call returns the trending searches in last 24 hours, but there were just too many information, one single search result could be 10-20 characters, which is not appropriate to present it in our website. Therefore we gave up to use these two APIs, in the end, we chose to use github trending api which returns the most trending github repo on github currently. To use the API, we also created a async function to retrieve the Promise object the API returns, then use await function to get the JSON object from the returned Promise object. \
+[![trends.png](https://i.postimg.cc/d3HsP03V/trends.png)](https://postimg.cc/Cn8TbSb3)
+####
+
 ## Work distribution
 
 
