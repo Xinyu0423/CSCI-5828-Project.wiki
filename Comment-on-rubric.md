@@ -9,7 +9,8 @@ You can also find out that we also rank our products in the main page by their r
 [![rank1.png](https://i.postimg.cc/fbL1pvXm/rank1.png)](https://postimg.cc/dhbWTr5V)
 
 ## Test Cases Implementation:
-For test cases, here is the "product" api we are testing on.
+### Testing on "product" Api 
+Here is the "product" api we are testing on.
 ```
 [
     {
@@ -59,6 +60,7 @@ For the forth test case, we put 60 instead of 50 to check if it fail (it should 
 Below is the testing result
 <a href="https://ibb.co/6nkg8kf"><img src="https://i.ibb.co/7Yq2Qq6/2021-04-27-5-56-51.png" alt="2021-04-27-5-56-51" border="0"></a>
 
+### Testing on "order" api
 Here is the order api we are testing on
 ```
 [
