@@ -9,7 +9,7 @@ You can also find out that we also rank our products in the main page by their r
 [![rank1.png](https://i.postimg.cc/fbL1pvXm/rank1.png)](https://postimg.cc/dhbWTr5V)
 
 ## Test Cases Implementation:
-For test cases, here is the "product" api we are testing.
+For test cases, here is the "product" api we are testing on.
 ```
 [
     {
@@ -59,4 +59,35 @@ For the forth test case, we put 60 instead of 50 to check if it fail (it should 
 Below is the testing result
 <a href="https://ibb.co/6nkg8kf"><img src="https://i.ibb.co/7Yq2Qq6/2021-04-27-5-56-51.png" alt="2021-04-27-5-56-51" border="0"></a>
 
-
+Here is the order api we are testing on
+```
+[
+    {
+        "oid": 101,
+        "address": null,
+        "item": null,
+        "quantity": null,
+        "o_pid": 100001
+    },
+    {
+        "oid": 102,
+        "address": null,
+        "item": null,
+        "quantity": null,
+        "o_pid": 100004
+    }
+]
+```
+We test the oder "oid", "quantity" and "o_pid"\
+```
+var jsonData = JSON.parse(responseBody);
+//Test the first item oid
+tests["oid"] = jsonData[0].oid === 101;
+//Test the second item o_pid
+tests["o_pid"] = jsonData[1].o_pid === 100004;
+//Test the first item quantity
+tests["quantity"] = jsonData[0].quantity === 1;
+```
+For quantity, we put 1 instead of null to check if it returns correct value (the test for quantity should fail because it is null but we put 1).\
+Here is testing result
+<a href="https://ibb.co/84wc7Ln"><img src="https://i.ibb.co/mFK8cVr/2021-04-27-6-10-33.png" alt="2021-04-27-6-10-33" border="0"></a>
