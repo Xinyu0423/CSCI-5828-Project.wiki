@@ -58,7 +58,7 @@ tests["price"] = jsonData[3].price === 60.0;
 ```
 For the forth test case, we put 60 instead of 50 to check if it fail (it should fail because the price for the item is 50.0).\
 Below is the testing result
-![Image text]( https://ibb.co/6nkg8kf)
+<a href="https://ibb.co/6nkg8kf"><img src="https://i.ibb.co/7Yq2Qq6/2021-04-27-5-56-51.png" alt="2021-04-27-5-56-51" border="0"></a>
 
 ### Testing on "order" api
 Here is the order api we are testing on
