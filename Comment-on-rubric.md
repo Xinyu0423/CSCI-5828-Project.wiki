@@ -8,4 +8,39 @@ After acquire the data, we then rank the repos by stars they have, to see which 
 You can also find out that we also rank our products in the main page by their ratings:\
 [![rank1.png](https://i.postimg.cc/fbL1pvXm/rank1.png)](https://postimg.cc/dhbWTr5V)
 
+## Test Cases Implementation:
+For test cases, here is the product api we are testing.
+```
+[
+    {
+        "pid": 100001,
+        "name": "Echo Dot (3rd Gen) ",
+        "intro": "Meet Echo Dot - Our most popular smart speaker with a fabric design. It is our most compact smart speaker that fits perfectly into small spaces.",
+        "price": 40.0,
+        "rating": 4.7
+    },
+    {
+        "pid": 100002,
+        "name": "Amazon Smart Plug",
+        "intro": "Amazon Smart Plug works with Alexa to add voice control to any outlet.",
+        "price": 25.0,
+        "rating": 4.5
+    },
+    {
+        "pid": 100003,
+        "name": "Wyze Cam v3 1080p HD Indoor/Outdoor Video Camera",
+        "intro": "Color Night Vision: Record night time video in full, vivid color in environments up to 25x darker than traditional cameras.",
+        "price": 30.0,
+        "rating": 4.8
+    },
+    {
+        "pid": 100004,
+        "name": "Fire TV Stick 4K streaming device with Alexa Voice Remote",
+        "intro": "Watch favorites from Netflix, YouTube, Prime Video, Disney+, Apple TV+, HBO Max, and more. Stream for free with Pluto TV, IMDb TV, and more.",
+        "price": 50.0,
+        "rating": 4.3
+    }
+]
+```
+
 
