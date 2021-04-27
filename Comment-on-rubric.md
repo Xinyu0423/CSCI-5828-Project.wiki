@@ -31,24 +31,8 @@ Below is the testing result
 
 ### Testing on "order" api
 Here is the order api we are testing on
-```
-[
-    {
-        "oid": 101,
-        "address": null,
-        "item": null,
-        "quantity": null,
-        "o_pid": 100001
-    },
-    {
-        "oid": 102,
-        "address": null,
-        "item": null,
-        "quantity": null,
-        "o_pid": 100004
-    }
-]
-```
+[![orderapi.png](https://i.postimg.cc/dtD29SZK/orderapi.png)](https://postimg.cc/KRS3Gf59)
+[![orders.png](https://i.postimg.cc/nhj1nwn1/orders.png)](https://postimg.cc/Bj3FgpL8)
 We test the oder "oid", "quantity" and "o_pid"\
 ```
 var jsonData = JSON.parse(responseBody);
