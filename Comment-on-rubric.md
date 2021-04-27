@@ -9,7 +9,7 @@ You can also find out that we also rank our products in the main page by their r
 [![rank1.png](https://i.postimg.cc/fbL1pvXm/rank1.png)](https://postimg.cc/dhbWTr5V)
 
 ## Test Cases Implementation:
-For test cases, here is the product api we are testing.
+For test cases, here is the "product" api we are testing.
 ```
 [
     {
@@ -42,5 +42,21 @@ For test cases, here is the product api we are testing.
     }
 ]
 ```
+We test it with product name, rating, pid and prices on different items with the code below.
+```
+var jsonData = JSON.parse(responseBody);
+//Test the first product name
+tests["name"] = jsonData[0].name === "Echo Dot (3rd Gen) ";
+//Test second product rating
+tests["rating"] = jsonData[1].rating === 4.5;
+//Test third product pid
+tests["pid"] = jsonData[2].pid === 100003;
+//Test fourth product price
+//This one should fail because price is 50 but we input 60
+tests["price"] = jsonData[3].price === 60.0;
+```
+For the forth test case, we put 60 instead of 50 to check if it fail (it should fail because the price for the item is 50.0).\
+Below is the testing result
+<a href="https://ibb.co/6nkg8kf"><img src="https://i.ibb.co/7Yq2Qq6/2021-04-27-5-56-51.png" alt="2021-04-27-5-56-51" border="0"></a>
 
 
