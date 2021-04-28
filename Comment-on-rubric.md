@@ -1,3 +1,8 @@
+## Web application basic form, reporting: 
+
+## Data collection Batch worker:
+
+
 ## Data Analyzer Implementation:
 For data analyzer, we first tried to use amazon api which can return the trending/top selling products currently on Amazon, but using this api call is not free and the price is overwhelming for us. So we turned to Goole trending search which is a api call returns the trending searches in last 24 hours, but there were just too many information, one single search result could be 10-20 characters, which is not appropriate to present it in our website. Therefore we gave up to use these two APIs, in the end, we chose to use github trending api which returns the most trending github repo on github currently. To use the API, we also created a async function to retrieve the Promise object the API returns, then use await function to get the JSON object from the returned Promise object.\
 [![trends.png](https://i.postimg.cc/d3HsP03V/trends.png)](https://postimg.cc/Cn8TbSb3)
@@ -7,7 +12,8 @@ After acquire the data, we then rank the repos by stars they have, to see which 
 
 You can also find out that we also rank our products in the main page by their ratings:\
 [![rank1.png](https://i.postimg.cc/fbL1pvXm/rank1.png)](https://postimg.cc/dhbWTr5V)
-## Test Cases Implementation:
+
+## Unit tests:
 ### Testing on "product" Api 
 Here is the "product" api we are testing on.
 [![5828api.png](https://i.postimg.cc/yxcf6Qm5/5828api.png)](https://postimg.cc/0K5GcCHd)
@@ -46,3 +52,25 @@ tests["quantity"] = jsonData[0].quantity === 1;
 For quantity, we put 1 instead of null to check if it returns correct value (the test for quantity should fail because it is null but we put 1).\
 Here is testing result
 <a href="https://ibb.co/84wc7Ln"><img src="https://i.ibb.co/mFK8cVr/2021-04-27-6-10-33.png" alt="2021-04-27-6-10-33" border="0"></a>
+
+## Data persistence any data store
+
+## Rest collaboration internal or API endpoint
+
+## Product environment
+
+## Integration tests
+
+## Using mock objects or any test doubles
+
+## Continuous integration
+
+## Production monitoring instrumenting
+
+## Acceptance tests
+
+## Event collaboration messaging
+
+## Continuous delivery
+
+
