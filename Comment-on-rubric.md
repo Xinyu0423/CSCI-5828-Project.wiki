@@ -1,5 +1,5 @@
 ## Web application basic form, reporting: 
-
+The web app has 
 ## Data collection Batch worker:
 
 
