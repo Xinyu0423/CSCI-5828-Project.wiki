@@ -66,9 +66,18 @@ As mentioned above, we had used [unsplashed random image api call](https://sourc
 We also used [Github trending api](https://www.npmjs.com/package/github-trends-api) to get the most trending repos from Github, the api returns a promise object which we set up an async function to get the value from the object.\
 [![trends2.png](https://i.postimg.cc/fWVkx0d5/trends2.png)](https://postimg.cc/F1Q9vzDJ)
 ## Product environment
+For project development, we installed npm package so we don't have to worry about dependencies and packages. \
+[![npm1.png](https://i.postimg.cc/wTdH7tQ1/npm1.png)](https://postimg.cc/pyk3SL7v)
 
+To set up the environment, just run 
+_npm install_ 
+_npm run dev_
+You can start to test and develop the program.
+For the development in team, we created a special github repo just for project development, each of us pushed our works to individual branch after development. And in the end of the project, we created pull and merge requests to merge each branch to get the complete working application. There is also a Heroku app called dev for us to test our deployment(in case the packages we install locally can't be installed on Heroku). After final update, the Heroku dev app was deleted.\
+This is what our dev repo looks like\
+[![dev-branch.png](https://i.postimg.cc/MKG505DN/dev-branch.png)](https://postimg.cc/fk6YDx1f)
 ## Integration tests
-
+For integration tests, after each changes had been made on dev repo, the team will test the changes on our dev Heroku app. Also throughout the testing, the team also watched reponse time, through put and Heorku build logs to see if there is any problems.
 ## Using mock objects or any test doubles
 
 ## Continuous integration
