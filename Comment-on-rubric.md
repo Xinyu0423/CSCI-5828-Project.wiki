@@ -53,11 +53,6 @@ tests["quantity"] = jsonData[0].quantity === 1;
 For quantity, we put 1 instead of null to check if it returns correct value (the test for quantity should fail because it is null but we put 1).\
 Here is testing result
 <a href="https://ibb.co/84wc7Ln"><img src="https://i.ibb.co/mFK8cVr/2021-04-27-6-10-33.png" alt="2021-04-27-6-10-33" border="0"></a>
-### Local test cases 
-we wrote pytest file for testing our api calls.\
-[![testpy.png](https://i.postimg.cc/Gh6xGyp1/testpy.png)](https://postimg.cc/MvbB8XRs)
-The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our 
-[api page](http://csci5828api.herokuapp.com/api/)
 
 ## Data persistence any data store
 We store our data in Heroku Postgresql database, which can be accesssed and managed through pgadmin after input credentials 
@@ -87,6 +82,12 @@ After testing on individual branches, we also merged and pull the changes from d
 [![github-branches.png](https://i.postimg.cc/0NLmSdQg/github-branches.png)](https://postimg.cc/GBxHwDGz)
 
 ## Using mock objects or any test doubles
+we wrote pytest file for testing our own api calls.\
+[![testpy.png](https://i.postimg.cc/Gh6xGyp1/testpy.png)](https://postimg.cc/MvbB8XRs)
+The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our 
+[api page](http://csci5828api.herokuapp.com/api/)
+We also created multiple console.log function to test api output while we running the project locally:\
+[![console.png](https://i.postimg.cc/LsvS0fhJ/console.png)](https://postimg.cc/rdd7DD1T)
 
 ## Continuous integration
 We used Github workflows to setup continous integration:\
@@ -107,6 +108,6 @@ We ran the external acceptance testing after our app had been deployed, we let o
 ## Event collaboration messaging
 
 ## Continuous delivery
-For continous delivery, after Heroku has been connected to our Github repo, any chances made on Github will be displayed on Heroku app. But before the code has been pushed to the branch, we will first test the new code in other branches, and in dev branch, we will create a pull request, to pull the changes the developers made to the dev branch, and test the applicaiton there. Until everything have been tested, we will merge the dev branch to the current main branch, then Heroku will rebuild again for the new changes. The graph below can describe what we have done for continous delivery.\
+For continous delivery, after Heroku has been connected to our Github repo, any chances made on Github will be displayed on Heroku app. But before the code has been pushed to the main branch, we will first test the new code in other branches, and in dev branch, we will create a pull request, to pull the changes the developers made to the dev branch, and test the applicaiton there. Until everything have been tested, we will merge the dev branch to the current main branch, then Heroku will rebuild again for the new changes. The graph below can describe what we have done for continous delivery.\
 [![ci.jpg](https://i.postimg.cc/jjYYjcnw/ci.jpg)](https://postimg.cc/9Dbn8GpC)
 
