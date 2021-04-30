@@ -77,12 +77,22 @@ For the development in team, we created a special github repo just for project d
 This is what our dev repo looks like\
 [![dev-branch.png](https://i.postimg.cc/MKG505DN/dev-branch.png)](https://postimg.cc/fk6YDx1f)
 ## Integration tests
-For integration tests, after each changes had been made on dev repo, the team will test the changes on our dev Heroku app. Also throughout the testing, the team also watched reponse time, through put and Heorku build logs to see if there is any problems.
+For integration tests, after each changes had been made on dev repo, the team will test the changes on our dev Heroku app. Also throughout the testing, the team also watched reponse time, through put and Heorku build logs to see if there is any problems. For each change, we will raise an issue on Github, the issue would be closed after we test it out.
+After testing on individual branches, we also merged and pull the changes from different branches to the dev branch, and we tested the dev branch on Heroku/local by monitoing the reponse time, through put, local build logs, etc. \
+[![github-branches.png](https://i.postimg.cc/0NLmSdQg/github-branches.png)](https://postimg.cc/GBxHwDGz)
+
 ## Using mock objects or any test doubles
 
 ## Continuous integration
+We used Github workflows to setup continous integration:\
+[![workflows1.png](https://i.postimg.cc/Cxs6m586/workflows1.png)](https://postimg.cc/4Yn53JBz)
+[![workflows2.png](https://i.postimg.cc/1t2Wfqx4/workflows2.png)](https://postimg.cc/njKKWMht)
+We used workflows to handle common build tasks, like continuous delivery and continuous integration, by creating a series of YAML files that contain a series of actions that determine our workflow. This is what our yaml file looks like:\
+[![yaml.png](https://i.postimg.cc/1X0psnsk/yaml.png)](https://postimg.cc/XBJZgvZL)
 
 ## Production monitoring instrumenting
+Since we deployed our app on Heroku, we used Heroku built-in tools to monitor our application. Herok has different tools to monitor the app as soon as it has been deployed on Heroku:\
+[![memo-usage.png](https://i.postimg.cc/KvwZx9sy/memo-usage.png)](https://postimg.cc/svPFJJrn)
 
 ## Acceptance tests
 
