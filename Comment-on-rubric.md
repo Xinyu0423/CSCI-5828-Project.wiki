@@ -98,7 +98,7 @@ We used workflows to handle common build tasks, like continuous delivery and con
 [![yaml.png](https://i.postimg.cc/1X0psnsk/yaml.png)](https://postimg.cc/XBJZgvZL)
 
 ## Production monitoring instrumenting
-Since we deployed our app on Heroku, we used Heroku built-in tools to monitor our application. Herok has different tools to monitor the app as soon as it has been deployed on Heroku:\
+Since we deployed our app on Heroku, we used Heroku built-in tools(metrics) to monitor our application. Herok has different tools to monitor the app as soon as it has been deployed on Heroku:\
 [![memo-usage.png](https://i.postimg.cc/KvwZx9sy/memo-usage.png)](https://postimg.cc/svPFJJrn)
 [![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
@@ -106,6 +106,7 @@ Since we deployed our app on Heroku, we used Heroku built-in tools to monitor ou
 We ran the external acceptance testing after our app had been deployed, we let our friends who didn't know the application to use and test the website. Also each of the team member performed internal testing for the parts who hadn't participated.
 
 ## Event collaboration messaging
+The team used Slack for daily communication and we are meeting on Zoom weekly. We also used Wechat since some of the team members were not checking Slack regularly.
 
 ## Continuous delivery
 For continous delivery, after Heroku has been connected to our Github repo, any chances made on Github will be displayed on Heroku app. But before the code has been pushed to the main branch, we will first test the new code in other branches, and in dev branch, we will create a pull request, to pull the changes the developers made to the dev branch, and test the applicaiton there. Until everything have been tested, we will merge the dev branch to the current main branch, then Heroku will rebuild again for the new changes. The graph below can describe what we have done for continous delivery.\
