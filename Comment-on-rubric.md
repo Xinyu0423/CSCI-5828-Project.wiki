@@ -87,14 +87,17 @@ After testing on individual branches, we also merged and pull the changes from d
 We used Github workflows to setup continous integration:\
 [![workflows1.png](https://i.postimg.cc/Cxs6m586/workflows1.png)](https://postimg.cc/4Yn53JBz)
 [![workflows2.png](https://i.postimg.cc/1t2Wfqx4/workflows2.png)](https://postimg.cc/njKKWMht)
+
 We used workflows to handle common build tasks, like continuous delivery and continuous integration, by creating a series of YAML files that contain a series of actions that determine our workflow. This is what our yaml file looks like:\
 [![yaml.png](https://i.postimg.cc/1X0psnsk/yaml.png)](https://postimg.cc/XBJZgvZL)
 
 ## Production monitoring instrumenting
 Since we deployed our app on Heroku, we used Heroku built-in tools to monitor our application. Herok has different tools to monitor the app as soon as it has been deployed on Heroku:\
 [![memo-usage.png](https://i.postimg.cc/KvwZx9sy/memo-usage.png)](https://postimg.cc/svPFJJrn)
+[![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
 ## Acceptance tests
+For acceptance tests, we first found 10 people to open and use the app simultaneously, and open the app in different platform: phone, ipad and in PC.\
 
 ## Event collaboration messaging
 
