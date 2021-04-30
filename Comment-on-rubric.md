@@ -97,7 +97,9 @@ Since we deployed our app on Heroku, we used Heroku built-in tools to monitor ou
 [![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
 ## Acceptance tests
-For acceptance tests, we used black box testing to test each feature of our website, and the method we used is functional testing, by 
+For acceptance tests, we wrote pytest file for testing our api calls.\
+[![testpy.png](https://i.postimg.cc/Gh6xGyp1/testpy.png)](https://postimg.cc/MvbB8XRs)
+The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our [api page](http://csci5828api.herokuapp.com/api/)
 
 
 ## Event collaboration messaging
