@@ -1,5 +1,6 @@
 ## Web application basic form, reporting: 
-The web app has 
+In this project, we are going to build a website for merchants to sell products. On this website, users would be able to search, view and purchase products, the merchant would be able to post products, accept orders, and monitor sales. The website would support user management, merchant management, product management and administration.
+we are going to use React.js to build the frontend and Flask as the backend server. We are going to use gradle as build tool and github actions as CI/CD platform. We plan to use docker container to test and deploy our work.
 ## Data collection Batch worker:
 
 
@@ -54,7 +55,7 @@ Here is testing result
 <a href="https://ibb.co/84wc7Ln"><img src="https://i.ibb.co/mFK8cVr/2021-04-27-6-10-33.png" alt="2021-04-27-6-10-33" border="0"></a>
 
 ## Data persistence any data store
-
+For
 ## Rest collaboration internal or API endpoint
 
 ## Product environment
