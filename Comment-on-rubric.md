@@ -53,9 +53,11 @@ tests["quantity"] = jsonData[0].quantity === 1;
 For quantity, we put 1 instead of null to check if it returns correct value (the test for quantity should fail because it is null but we put 1).\
 Here is testing result
 <a href="https://ibb.co/84wc7Ln"><img src="https://i.ibb.co/mFK8cVr/2021-04-27-6-10-33.png" alt="2021-04-27-6-10-33" border="0"></a>
-### For other test cases, we wrote pytest file for testing our api calls.\
+### Local test cases 
+we wrote pytest file for testing our api calls.\
 [![testpy.png](https://i.postimg.cc/Gh6xGyp1/testpy.png)](https://postimg.cc/MvbB8XRs)
-The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our [api page](http://csci5828api.herokuapp.com/api/)
+The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our 
+[api page](http://csci5828api.herokuapp.com/api/)
 
 ## Data persistence any data store
 We store our data in Heroku Postgresql database, which can be accesssed and managed through pgadmin after input credentials 
@@ -100,11 +102,11 @@ Since we deployed our app on Heroku, we used Heroku built-in tools to monitor ou
 [![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
 ## Acceptance tests
-
-
+We ran the external acceptance testing after our app had been deployed, we let our friends who didn't know the application to use and test the website. Also each of the team member performed internal testing for the parts who hadn't participated.\
 
 ## Event collaboration messaging
 
 ## Continuous delivery
-
+For continous delivery, after Heroku has been connected to our Github repo, any chances made on Github will be displayed on Heroku app. But before the code has been pushed to the branch, we will first test the new code in other branches, and in dev branch, we will create a pull request, to pull the changes the developers made to the dev branch, and test the applicaiton there. Until everything have been tested, we will merge the dev branch to the current main branch, then Heroku will rebuild again for the new changes. The graph below can describe what we have done for continous delivery.\
+[![ci.jpg](https://i.postimg.cc/jjYYjcnw/ci.jpg)](https://postimg.cc/9Dbn8GpC)
 
