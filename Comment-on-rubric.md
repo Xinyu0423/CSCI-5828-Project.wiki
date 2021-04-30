@@ -1,5 +1,5 @@
 ## Web application basic form, reporting: 
-In this project, we are going to build a website for merchants to sell products. On this website, users would be able to search, view and purchase products, the merchant would be able to post products, accept orders, and monitor sales. The website would support user management, merchant management, product management and administration.
+In this project, we are going to build a website for merchants to display products. On this website, users would be able to search, view products, The website would support order management, product management and administration.
 we are going to use React.js to build the frontend and Flask as the backend server. We are going to use gradle as build tool and github actions as CI/CD platform. We plan to use docker container to test and deploy our work.
 ## Data collection Batch worker:
 We collected the data from Amazon, github and unsplashed. The product information we get from Amazon are injected into our database. We used Github trending api to retrieve the top trending repos from Github, and we used unsplashed random image api to generate random images in product info page. 
@@ -97,7 +97,8 @@ Since we deployed our app on Heroku, we used Heroku built-in tools to monitor ou
 [![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
 ## Acceptance tests
-For acceptance tests, we first found 10 people to open and use the app simultaneously, and open the app in different platform: phone, ipad and in PC.\
+For acceptance tests, we used black box testing to test each feature of our website, and the method we used is functional testing, by 
+
 
 ## Event collaboration messaging
 
