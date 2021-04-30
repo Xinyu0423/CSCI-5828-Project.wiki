@@ -103,7 +103,7 @@ Since we deployed our app on Heroku, we used Heroku built-in tools to monitor ou
 [![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
 ## Acceptance tests
-We ran the external acceptance testing after our app had been deployed, we let our friends who didn't know the application to use and test the website. Also each of the team member performed internal testing for the parts who hadn't participated.\
+We ran the external acceptance testing after our app had been deployed, we let our friends who didn't know the application to use and test the website. Also each of the team member performed internal testing for the parts who hadn't participated.
 
 ## Event collaboration messaging
 
