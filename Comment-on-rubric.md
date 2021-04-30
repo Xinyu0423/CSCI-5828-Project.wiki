@@ -53,6 +53,9 @@ tests["quantity"] = jsonData[0].quantity === 1;
 For quantity, we put 1 instead of null to check if it returns correct value (the test for quantity should fail because it is null but we put 1).\
 Here is testing result
 <a href="https://ibb.co/84wc7Ln"><img src="https://i.ibb.co/mFK8cVr/2021-04-27-6-10-33.png" alt="2021-04-27-6-10-33" border="0"></a>
+### For other test cases, we wrote pytest file for testing our api calls.\
+[![testpy.png](https://i.postimg.cc/Gh6xGyp1/testpy.png)](https://postimg.cc/MvbB8XRs)
+The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our [api page](http://csci5828api.herokuapp.com/api/)
 
 ## Data persistence any data store
 We store our data in Heroku Postgresql database, which can be accesssed and managed through pgadmin after input credentials 
@@ -97,9 +100,7 @@ Since we deployed our app on Heroku, we used Heroku built-in tools to monitor ou
 [![response-time.png](https://i.postimg.cc/vHMK95g6/response-time.png)](https://postimg.cc/NLJbv9xg)
 
 ## Acceptance tests
-For acceptance tests, we wrote pytest file for testing our api calls.\
-[![testpy.png](https://i.postimg.cc/Gh6xGyp1/testpy.png)](https://postimg.cc/MvbB8XRs)
-The code above is to test the api we wrote on our own, to retrieve data from database. Here you can find our [api page](http://csci5828api.herokuapp.com/api/)
+
 
 
 ## Event collaboration messaging
